@@ -1,0 +1,324 @@
+/* Responsive full-width card and text alignment */
+.profile-card-dark {
+	width: 100vw !important;
+	max-width: 100vw !important;
+	border-radius: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+.profile-dots-bg {
+	width: 100vw !important;
+	border-radius: 0 !important;
+	padding-left: 0 !important;
+	padding-right: 0 !important;
+}
+.profile-card-dark h2 {
+	text-align: center;
+	width: 100%;
+	padding-left: 0;
+	padding-right: 0;
+}
+.profile-card-dark .subtitle {
+	text-align: center;
+	width: 100%;
+	padding-left: 0;
+	padding-right: 0;
+}
+@media (max-width: 900px) {
+	.profile-card-dark h2,
+	.profile-card-dark .subtitle {
+		padding-left: 0;
+		padding-right: 0;
+	}
+}
+@media (max-width: 600px) {
+	.profile-card-dark h2,
+	.profile-card-dark .subtitle {
+		text-align: center;
+		padding-left: 0;
+		padding-right: 0;
+	}
+	.profile-dots-bg {
+		padding: 1.2rem 0.2rem !important;
+	}
+}
+/* Dotted animation only on card */
+.profile-dots-bg {
+	position: relative;
+	background: transparent;
+	overflow: hidden;
+}
+.profile-dots-bg::before {
+	content: "";
+	position: absolute;
+	top: 0; left: 0; right: 0; bottom: 0;
+	z-index: 0;
+	background: radial-gradient(circle, #3fd0ff 1.2px, transparent 1.2px) repeat;
+	background-size: 24px 24px;
+	animation: moveDots 4s linear infinite;
+	opacity: 0.13;
+	pointer-events: none;
+	border-radius: inherit;
+}
+.profile-dots-bg > * {
+	position: relative;
+	z-index: 1;
+}
+body, html {
+	background: #181c23 !important;
+}
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+	.profile-card-dark {
+		max-width: 95vw;
+		margin: 2rem auto 0 auto;
+	}
+}
+@media (max-width: 600px) {
+	.profile-card-dark {
+		max-width: 99vw;
+		margin: 1.2rem auto 0 auto;
+		padding: 0 0.5rem;
+	}
+	.profile-pic {
+		width: 80px;
+		height: 80px;
+		margin-bottom: 0.7rem;
+	}
+	.profile-card-dark h2, .profile-card-dark .text-white {
+		font-size: 1.3rem;
+		margin-bottom: 0.3rem;
+	}
+	.profile-card-dark .subtitle {
+		font-size: 0.95rem;
+		margin-bottom: 1rem;
+	}
+	.profile-card-dark .btn-primary, .profile-card-dark .btn-outline-primary {
+		font-size: 0.85rem;
+		padding: 0.28rem 0.85rem;
+		border-radius: 0.9rem;
+	}
+	.profile-card-dark .btn-primary svg, .profile-card-dark .btn-outline-primary svg {
+		width: 16px;
+		height: 16px;
+	}
+}
+.profile-bg-black {
+		background: none !important;
+		overflow: visible;
+		position: relative;
+		width: 100vw;
+		min-height: unset;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		align-items: flex-start;
+		justify-content: center;
+}
+
+/* Dotted animated background */
+.profile-bg-black::before {
+		content: "";
+		position: fixed;
+		top: 0; left: 0; width: 100vw; height: 100vh;
+		z-index: 0;
+		background: radial-gradient(circle, #3fd0ff 1.2px, transparent 1.2px) repeat;
+		background-size: 24px 24px;
+		animation: moveDots 4s linear infinite;
+		opacity: 0.13;
+		pointer-events: none;
+}
+
+@keyframes moveDots {
+	0% { background-position: 0 0; }
+	100% { background-position: 28px 28px; }
+}
+
+.profile-card-dark {
+		background: transparent !important;
+		box-shadow: none !important;
+		border-radius: 0 !important;
+		border: none !important;
+		margin: 2.5rem auto 0 auto;
+		max-width: 600px;
+		transition: none;
+		position: relative;
+		z-index: 2;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		padding: 0;
+}
+.profile-card-dark:hover {
+	box-shadow: 0 16px 48px 0 rgba(31, 38, 135, 0.35);
+	border: 2.5px solid #6366f1;
+}
+
+.profile-pic {
+		width: 120px;
+		height: 120px;
+		object-fit: cover;
+		border: 4px solid #3fd0ff;
+		background: #181a1b;
+		box-shadow: 0 0 0 4px #181a1b, 0 4px 32px rgba(63,208,255,0.18);
+		padding: 0;
+		margin-bottom: 1.2rem;
+		transition: box-shadow 0.3s, transform 0.3s;
+}
+.profile-pic:hover {
+		transform: scale(1.06) rotate(-2deg);
+		box-shadow: 0 0 0 6px #3fd0ff, 0 8px 32px rgba(63,208,255,0.25);
+	box-shadow: 0 8px 32px rgba(99,102,241,0.25);
+}
+
+.profile-card-dark h2 {
+	font-size: 1.4rem;
+	letter-spacing: 0.5px;
+	line-height: 1.3;
+	margin-bottom: 1rem;
+	background: linear-gradient(90deg, #fff, #60a5fa 80%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	text-fill-color: transparent;
+	text-align: center;
+}
+
+.profile-card-dark .btn-primary, .profile-card-dark .btn-outline-primary {
+	font-size: 1.05rem;
+	padding: 0.6rem 2rem;
+	border-radius: 2rem;
+	box-shadow: 0 2px 8px rgba(13,110,253,0.10);
+	transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.2s;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+}
+.profile-card-dark .btn-primary:hover, .profile-card-dark .btn-outline-primary:hover {
+	box-shadow: 0 4px 16px rgba(13,110,253,0.18);
+	transform: translateY(-2px) scale(1.04);
+}
+/* Profile bar fixed at top, full width, dark background */
+.profile-bg-black {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	min-height: auto;
+	background: #111;
+	z-index: 1000;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+}
+/* Full width, edge-to-edge dark profile card */
+.profile-card-dark {
+	width: 100vw;
+	max-width: 100vw;
+	background: #181a1b;
+	border-radius: 0;
+	box-shadow: none;
+	color: #fff;
+	margin-left: calc(-50vw + 50%);
+	margin-right: calc(-50vw + 50%);
+	min-height: 120px;
+	padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+}
+
+.profile-card-dark h2, .profile-card-dark .text-white {
+	color: #fff !important;
+}
+
+.profile-card-dark .btn-outline-primary {
+	color: #fff;
+	border-color: #fff;
+}
+.profile-card-dark .btn-outline-primary:hover {
+	background: #fff;
+	color: #0d6efd;
+}
+
+.profile-card-dark .btn-primary {
+	background: #0d6efd;
+	border: none;
+}
+
+
+.animated-profile {
+	background: transparent;
+}
+
+.animated-profile h2, .animated-profile .text-white {
+	color: #fff !important;
+}
+
+.btn-outline-primary {
+	color: #fff;
+	border-color: #fff;
+}
+.btn-outline-primary:hover {
+	background: #fff;
+	color: #0d6efd;
+}
+
+/* Animated profile section */
+.animated-profile {
+	animation: fadeInUp 1.2s cubic-bezier(0.23, 1, 0.32, 1);
+	background: linear-gradient(135deg, #f8fafc 60%, #e0e7ff 100%);
+	border-radius: 1.5rem;
+	box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+	transition: box-shadow 0.3s;
+}
+.animated-profile:hover {
+	box-shadow: 0 16px 48px 0 rgba(31, 38, 135, 0.25);
+}
+
+@keyframes fadeInUp {
+	0% {
+		opacity: 0;
+		transform: translateY(40px);
+	}
+	100% {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.profile-pic {
+	width: 90px;
+	height: 90px;
+	object-fit: cover;
+	border: 4px solid #fff;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+	transition: transform 0.3s;
+}
+.profile-pic:hover {
+	transform: scale(1.05) rotate(-2deg);
+}
+
+.btn-primary, .btn-outline-primary {
+	font-size: 0.75rem;
+	padding: 0.18rem 0.7rem;
+	border-radius: 0.7rem;
+	min-width: 80px;
+	min-height: 28px;
+}
+.profile-card-dark .btn-primary svg, .profile-card-dark .btn-outline-primary svg {
+	width: 14px;
+	height: 14px;
+	transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover, .btn-outline-primary:hover {
+	box-shadow: 0 4px 16px rgba(13,110,253,0.15);
+}
+
+h2 span.text-primary {
+	background: linear-gradient(90deg, #6366f1, #0ea5e9);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	text-fill-color: transparent;
+}
